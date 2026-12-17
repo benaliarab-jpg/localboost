@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LocalBoost · Le référencement local automatique sur Google, Maps et les IA</title>
+<meta name="description" content="LocalBoost audite votre site et votre fiche Google, choisit vos mots-clés locaux, rédige vos contenus, répond à vos avis et suit votre visibilité dans les IA. Prix affichés, essai gratuit 14 jours.">
+<meta property="og:title" content="LocalBoost · Soyez la réponse quand vos clients cherchent près de chez eux">
+<meta property="og:description" content="Le référencement local en automatique : Google, Google Maps, ChatGPT, Claude, Perplexity.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='9' fill='%230f766e'/><path d='M16 6c-4.4 0-8 3.4-8 7.8C8 19.6 16 26 16 26s8-6.4 8-12.2C24 9.4 20.4 6 16 6zm0 10.5a2.8 2.8 0 1 1 0-5.6 2.8 2.8 0 0 1 0 5.6z' fill='white'/></svg>">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"LocalBoost","applicationCategory":"BusinessApplication","operatingSystem":"Web","offers":{"@type":"AggregateOffer","priceCurrency":"EUR","lowPrice":"49","highPrice":"249"},"description":"Logiciel de référencement local automatique pour les entreprises de proximité."}
+</script>
+</head>
+<body>
+
+<nav class="nav" id="nav">
+  <div class="wrap">
+    <a class="logo" href="/"><span class="logo-mark"><svg viewBox="0 0 24 24"><path d="M12 2C7.6 2 4 5.4 4 9.8 4 15.6 12 22 12 22s8-6.4 8-12.2C20 5.4 16.4 2 12 2zm0 10.5a2.8 2.8 0 1 1 0-5.6 2.8 2.8 0 0 1 0 5.6z" fill="#fff"/></svg></span>LocalBoost</a>
+    <div class="nav-links">
+      <a href="#fonctions">Fonctionnalités</a>
+      <a href="#comparatif">Comparatif</a>
+      <a href="#tarifs">Tarifs</a>
+      <a href="#faq">FAQ</a>
+    </div>
+    <div class="nav-cta">
+      <a class="link" href="/app">Connexion</a>
+      <a class="btn btn-primary btn-sm" href="/app#inscription">Essai gratuit</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Référencement local automatique</span>
+      <h1>Vos clients cherchent près de chez eux. <span class="hl">Soyez la réponse.</span></h1>
+      <p class="lead">LocalBoost fait chaque semaine le travail d'une agence SEO locale : audit, mots-clés, contenus, avis Google et visibilité dans les assistants IA. Vous gardez la main, il fait le reste.</p>
+      <div class="engines"><span>Google</span><span>Google Maps</span><span>ChatGPT</span><span>Claude</span><span>Perplexity</span><span>Gemini</span><span>Bing</span></div>
+
+      <form class="audit-form" id="auditForm">
+        <input name="url" placeholder="monentreprise.fr" required aria-label="Adresse de votre site" autocomplete="url">
+        <input name="activity" placeholder="Activité" required aria-label="Votre activité">
+        <input name="city" placeholder="Ville" required aria-label="Votre ville">
+        <button class="btn btn-accent" type="submit">Audit gratuit</button>
+      </form>
+      <div class="trust"><span>Résultat en 30 secondes</span><span>Sans inscription</span><span>Score réel, pas un formulaire</span></div>
+    </div>
+
+    <div class="mock" aria-hidden="true">
+      <div class="mock-card">
+        <div class="mock-search"><span class="dot"></span>ostéopathe lyon 6</div>
+        <div class="mock-map">
+          <span class="pin" style="left:18%;top:30%"><b>2</b></span>
+          <span class="pin" style="left:70%;top:52%"><b>3</b></span>
+          <span class="pin me" style="left:44%;top:22%"><b>1</b></span>
+        </div>
+        <div class="mock-list">
+          <div class="mock-item me"><span class="rank">1</span><div><b>Votre cabinet</b><div class="stars">★★★★★ <span class="muted">4,9 · 128 avis</span></div></div></div>
+          <div class="mock-item"><span class="rank">2</span><div><b>Cabinet concurrent</b><div class="stars">★★★★☆ <span class="muted">4,4 · 52 avis</span></div></div></div>
+          <div class="mock-item"><span class="rank">3</span><div><b>Autre cabinet</b><div class="stars">★★★★☆ <span class="muted">4,2 · 31 avis</span></div></div></div>
+        </div>
+      </div>
+      <div class="mock-float b"><span class="muted">Cité par</span><b>Claude · ChatGPT</b></div>
+      <div class="mock-float a"><span class="muted">Score SEO local</span><b style="color:var(--brand)">87/100</b></div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div id="auditResult" class="audit-result" hidden></div>
+  </div>
+</header>
+
+<section class="block alt" id="fonctions">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Ce que LocalBoost fait pour vous</span>
+      <h2>Six chantiers d'agence, en pilote automatique.</h2>
+      <p class="muted">Le référencement local, c'est votre site, votre fiche Google, vos avis et désormais les réponses des IA. LocalBoost travaille les quatre ensemble.</p>
+    </div>
+    <div class="features">
+      <div class="feature reveal"><div class="icon">⌕</div><h3>Audit chaque semaine</h3><p>30 points vérifiés sur votre site : titres, données structurées, téléphone, adresse, vitesse mobile. Chaque problème arrive avec sa correction.</p></div>
+      <div class="feature reveal"><div class="icon">#</div><h3>Mots-clés de votre quartier</h3><p>Les recherches que vos clients tapent vraiment : activité + ville, quartiers, services précis. Positions Google Maps suivies.</p></div>
+      <div class="feature reveal"><div class="icon">✎</div><h3>Contenus rédigés pour vous</h3><p>Posts pour votre fiche Google, articles, pages quartier et FAQ. Vous relisez, vous validez, c'est publié.</p></div>
+      <div class="feature new reveal"><span class="tag">Nouveau</span><div class="icon">★</div><h3>Avis Google pilotés</h3><p>Réponses personnalisées à chaque avis en un clic, et campagnes SMS/email pour obtenir plus d'avis de vos clients satisfaits.</p></div>
+      <div class="feature new reveal"><span class="tag">Nouveau</span><div class="icon">✦</div><h3>Visibilité dans les IA</h3><p>On pose aux assistants IA les questions de vos clients (« meilleur plombier à Nantes ? ») et on mesure si vous êtes cité, et à quel rang.</p></div>
+      <div class="feature reveal"><div class="icon">⇄</div><h3>Concurrents décortiqués</h3><p>Le même audit sur vos concurrents directs : vous voyez exactement ce qu'ils font mieux, et ce qu'il faut corriger pour passer devant.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <div class="section-head center center reveal">
+      <span class="eyebrow">Comment ça marche</span>
+      <h2>Opérationnel en 5 minutes.</h2>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><h3>Vous décrivez votre entreprise</h3><p class="muted">Nom, activité, ville, quartiers desservis, site. Pas besoin de vous y connaître en SEO.</p></div>
+      <div class="step reveal"><h3>LocalBoost fait le plan</h3><p class="muted">Audit, mots-clés, concurrents, priorités : votre feuille de route est prête immédiatement.</p></div>
+      <div class="step reveal"><h3>Il avance chaque semaine</h3><p class="muted">Contenus, réponses aux avis, suivi des positions et des IA, rapport mensuel. Vous validez en quelques clics.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="block alt" id="comparatif">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Comparatif</span>
+      <h2>Le résultat d'une agence, la transparence en plus.</h2>
+    </div>
+    <div class="reveal" style="overflow-x:auto">
+      <table class="compare">
+        <tr><th></th><th>Agence SEO</th><th>Faire soi-même</th><th class="us">LocalBoost</th></tr>
+        <tr><td>Prix</td><td>300 à 1 500 €/mois</td><td>Gratuit, mais des heures</td><td class="us">À partir de 49 €/mois, affiché</td></tr>
+        <tr><td>Engagement</td><td>Souvent 12 mois</td><td>—</td><td class="us">Sans engagement, essai 14 jours</td></tr>
+        <tr><td>Temps pour vous</td><td>Réunions et échanges</td><td>Plusieurs heures par semaine</td><td class="us">10 minutes par semaine</td></tr>
+        <tr><td>Avis Google</td><td>Rarement inclus</td><td>À la main</td><td class="us">Réponses IA + campagnes</td></tr>
+        <tr><td>Visibilité dans les IA</td><td>Rarement mesurée</td><td>Impossible à suivre</td><td class="us">Mesurée chaque semaine</td></tr>
+        <tr><td>Paiement</td><td>Devis, rendez-vous</td><td>—</td><td class="us">En ligne, en 1 minute</td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="tarifs">
+  <div class="wrap center">
+    <div class="section-head center reveal">
+      <span class="eyebrow">Tarifs</span>
+      <h2>Des prix clairs. Pas d'appel obligatoire.</h2>
+      <p class="muted">14 jours d'essai gratuit avec toutes les fonctions, sans carte bancaire. Sans engagement.</p>
+    </div>
+    <div class="toggle" role="group" aria-label="Période de facturation">
+      <button type="button" class="on" data-period="mensuel">Mensuel</button>
+      <button type="button" data-period="annuel">Annuel <span class="save">2 mois offerts</span></button>
+    </div>
+    <div class="plans" id="plans" style="text-align:left"></div>
+    <p class="muted" style="margin-top:22px">Prix HT. Pas de site internet ? LocalBoost peut ne travailler que votre fiche Google.</p>
+  </div>
+</section>
+
+<section class="block alt" id="faq">
+  <div class="wrap">
+    <div class="section-head center reveal"><span class="eyebrow">Questions fréquentes</span><h2>Vos questions, nos réponses.</h2></div>
+    <div class="faq">
+      <details><summary>Faut-il s'y connaître en SEO ?</summary><p>Non. LocalBoost explique chaque action en langage clair et vous dit exactement quoi faire, ou le fait pour vous. Vous suivez les résultats : score, positions, avis, citations dans les IA.</p></details>
+      <details><summary>Me garantissez-vous la première place sur Google ?</summary><p>Non, et personne ne peut le garantir honnêtement : Google décide. Ce que nous garantissons, c'est un travail régulier sur tous les leviers qui comptent, et des résultats mesurés et visibles dans votre tableau de bord.</p></details>
+      <details><summary>Qu'est-ce que la « visibilité dans les IA » ?</summary><p>De plus en plus de clients demandent à ChatGPT, Claude ou Perplexity « quel est le meilleur ostéopathe à Lyon ? ». LocalBoost pose ces questions régulièrement, note si votre entreprise est recommandée et à quel rang, et vous aide à être cité (FAQ, données structurées, cohérence de vos informations).</p></details>
+      <details><summary>Les contenus sont-ils publiés sans mon accord ?</summary><p>Non. Chaque contenu et chaque réponse à un avis passe par vous : vous relisez, modifiez si besoin, puis validez.</p></details>
+      <details><summary>Avez-vous besoin de mon mot de passe Google ?</summary><p>Jamais. Pour votre fiche Google, vous nous ajoutez comme gestionnaire depuis votre compte, comme vous le feriez pour un employé. Vous pouvez nous retirer l'accès à tout moment.</p></details>
+      <details><summary>Quand vais-je voir des résultats ?</summary><p>Les corrections techniques jouent en quelques semaines. Les positions sur Google Maps progressent en général entre 1 et 3 mois, selon la concurrence de votre secteur et de votre ville.</p></details>
+      <details><summary>Je peux arrêter quand je veux ?</summary><p>Oui. Les offres mensuelles se résilient en un clic depuis votre espace, sans frais. Vos contenus restent à vous.</p></details>
+      <details><summary>C'est fait pour mon activité ?</summary><p>LocalBoost est conçu pour les entreprises dont les clients viennent de leur ville : artisans, santé, bien-être, immobilier, auto-écoles, restaurants, commerces, professions libérales. Si vous vendez dans toute la France, un outil de SEO national vous conviendra mieux.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <div class="final reveal">
+      <h2>Vos clients vous cherchent déjà.<br>Est-ce qu'ils vous trouvent ?</h2>
+      <p>Lancez votre audit gratuit : votre score, vos points faibles et vos priorités en 30 secondes.</p>
+      <a class="btn btn-accent" href="#top" onclick="document.querySelector('#auditForm input').focus();return false;">Faire mon audit gratuit</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div><a class="logo" href="/" style="font-size:17px"><span class="logo-mark" style="width:24px;height:24px"><svg viewBox="0 0 24 24"><path d="M12 2C7.6 2 4 5.4 4 9.8 4 15.6 12 22 12 22s8-6.4 8-12.2C20 5.4 16.4 2 12 2zm0 10.5a2.8 2.8 0 1 1 0-5.6 2.8 2.8 0 0 1 0 5.6z" fill="#fff"/></svg></span>LocalBoost</a>
+    <p style="margin-top:10px">Le référencement local en automatique, pour les entreprises de proximité.</p></div>
+    <div><a href="#tarifs">Tarifs</a> · <a href="#faq">FAQ</a> · <a href="/app">Connexion</a> · <a href="/mentions-legales">Mentions légales</a></div>
+    <div style="width:100%;font-size:12.5px">© <span id="y"></span> LocalBoost. Google, Google Maps, ChatGPT, Claude, Perplexity, Gemini et Bing sont des marques de leurs propriétaires ; LocalBoost n'est affilié à aucun d'eux.</div>
+  </div>
+</footer>
+
+<script src="/landing.js" type="module"></script>
+</body>
+</html>

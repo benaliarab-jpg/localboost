@@ -1,0 +1,20 @@
+# Déploiement Render (Blueprint). Offre gratuite : les données (SQLite) sont effacées à chaque redémarrage.
+# Pour les conserver : plan: starter + bloc disk (mountPath /data) + DB_PATH=/data/localboost.db.
+services:
+  - type: web
+    name: localboost
+    runtime: node
+    region: frankfurt
+    plan: free
+    buildCommand: npm ci --omit=dev
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: AI_PROVIDER
+        value: auto
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: ANTHROPIC_API_KEY
+        sync: false
